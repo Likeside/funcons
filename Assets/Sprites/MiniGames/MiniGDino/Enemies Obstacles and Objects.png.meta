@@ -1,0 +1,1215 @@
+fileFormatVersion: 2
+guid: 88910304eda44dd4da1739c802d96c7e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3490572943165760777
+    second: Browser Games - Google Dinosaur Run Game - Enemies Obstacles and Objects_0
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Enemies Obstacles and Objects_0
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 447
+        width: 46
+        height: 38
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bdff43a0c3ba0094883c7d9f0b8eff44
+      internalID: -1662820301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemies Obstacles and Objects_1
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 447
+        width: 46
+        height: 38
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dce860406bfc0f142b575d53457fb37f
+      internalID: 469256633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemies Obstacles and Objects_2
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 362
+        width: 92
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5cb116fffe0e8e74a9cf23ba90a9c7ec
+      internalID: 371563157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemies Obstacles and Objects_3
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 362
+        width: 92
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 533ea53d63365434189ee22cadd006d6
+      internalID: -1195175608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemies Obstacles and Objects_4
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 303
+        width: 17
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8da7d4891b04445429db7009eacd86b9
+      internalID: -512703915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemies Obstacles and Objects_5
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 303
+        width: 17
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c7f457bb79ac16c4b8679f49b4ca3ddb
+      internalID: -1336776369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemies Obstacles and Objects_6
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 303
+        width: 17
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0ea8b0771a9b98e48a40db99ccef4880
+      internalID: -981492499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemies Obstacles and Objects_7
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 303
+        width: 17
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e8653593a5792194d99026ebd49784f4
+      internalID: -1989871456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemies Obstacles and Objects_8
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 303
+        width: 17
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f57420ae94c79f943b88aac678e4c011
+      internalID: 798531690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemies Obstacles and Objects_9
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 303
+        width: 17
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f2d40be211b152949a674959863e4711
+      internalID: -1764990865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemies Obstacles and Objects_10
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 302
+        width: 25
+        height: 50
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7382b8ae0bd30ee4f847d59aeb6e0206
+      internalID: -82474162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemies Obstacles and Objects_11
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 302
+        width: 24
+        height: 50
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 85654cebd653e8d499184ef904b606d5
+      internalID: 115966248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemies Obstacles and Objects_12
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 302
+        width: 25
+        height: 50
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 594f8cb454bad9247a68537173ddb092
+      internalID: 1489742128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemies Obstacles and Objects_13
+      rect:
+        serializedVersion: 2
+        x: 227
+        y: 302
+        width: 76
+        height: 50
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 80ed3a1724f9e4b48a8cf167034258ed
+      internalID: 2010543154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemies Obstacles and Objects_15
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 191
+        width: 34
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bfeca783d472e6e4eb1f891ae7740a23
+      internalID: -102024294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemies Obstacles and Objects_16
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 191
+        width: 34
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a25bb2140a956d740a1d820de94e8759
+      internalID: -1035138452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemies Obstacles and Objects_17
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 191
+        width: 34
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b6d9fde32c076524fb8fb236b1bc6df6
+      internalID: 1831089893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemies Obstacles and Objects_18
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 191
+        width: 34
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5ca1936d7afc3a14ea43ce0f3199aaa9
+      internalID: -288979885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemies Obstacles and Objects_19
+      rect:
+        serializedVersion: 2
+        x: 174
+        y: 191
+        width: 34
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 162114cb706409f40986b85eb3caea09
+      internalID: -1801181839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemies Obstacles and Objects_20
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 191
+        width: 33
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 690ce94128b66e84c81707831cf4a736
+      internalID: -2015941215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemies Obstacles and Objects_21
+      rect:
+        serializedVersion: 2
+        x: 259
+        y: 191
+        width: 50
+        height: 100
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ed06ec00e503f1443be062b5aa7aff84
+      internalID: -900507355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemies Obstacles and Objects_22
+      rect:
+        serializedVersion: 2
+        x: 317
+        y: 191
+        width: 48
+        height: 100
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: da5dd8f5e30a4e0478fffed0326e57d6
+      internalID: 1507511999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemies Obstacles and Objects_23
+      rect:
+        serializedVersion: 2
+        x: 375
+        y: 191
+        width: 50
+        height: 100
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3996f34b9397ef14ba44394c9b7b24a6
+      internalID: 1005635840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemies Obstacles and Objects_24
+      rect:
+        serializedVersion: 2
+        x: 433
+        y: 191
+        width: 86
+        height: 100
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d813c9810c43d9d40918ad45c0b09b18
+      internalID: 958691341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemies Obstacles and Objects_25
+      rect:
+        serializedVersion: 2
+        x: 509
+        y: 191
+        width: 74
+        height: 100
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7742ff2777ebb664fa6a8f91c40bfb70
+      internalID: -543529013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemies Obstacles and Objects_26
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 128
+        width: 20
+        height: 57
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ee2cae2337a455d448854af376b1f0cc
+      internalID: 413494534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemies Obstacles and Objects_27
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 128
+        width: 52
+        height: 50
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a6d1b1bf80833e745b0659722f6c460b
+      internalID: -616126311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemies Obstacles and Objects_28
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 133
+        width: 23
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 15c7d15aee7f77549a6a3eab8d0752b8
+      internalID: 2110824254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemies Obstacles and Objects_29
+      rect:
+        serializedVersion: 2
+        x: 125
+        y: 133
+        width: 39
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2a8cf19c5d500f04aa96afdf88f522e0
+      internalID: -680501891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemies Obstacles and Objects_30
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 133
+        width: 55
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 54e08324f3dd8e945b13b70e9ddcdd9c
+      internalID: -656535250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemies Obstacles and Objects_31
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 128
+        width: 25
+        height: 39
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5ac7aa6cd8174ac43bd0f5d6414cdfc4
+      internalID: 2071265559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemies Obstacles and Objects_32
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 128
+        width: 43
+        height: 39
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 06d1124dd95713948a54d14c35825a22
+      internalID: 1016083310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemies Obstacles and Objects_33
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 128
+        width: 61
+        height: 39
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a8990a21d05aa5545b06ca69fdb134bf
+      internalID: 337980833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemies Obstacles and Objects_34
+      rect:
+        serializedVersion: 2
+        x: 367
+        y: 133
+        width: 27
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5726bcfcfbd17f24c8c77b14be188b0e
+      internalID: -1371196071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemies Obstacles and Objects_35
+      rect:
+        serializedVersion: 2
+        x: 399
+        y: 133
+        width: 54
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e676e965e30299b4ea717bd0dab5123e
+      internalID: -863666365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemies Obstacles and Objects_36
+      rect:
+        serializedVersion: 2
+        x: 458
+        y: 128
+        width: 42
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3d34966171097554d91fc23be1f7a082
+      internalID: -911461497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemies Obstacles and Objects_37
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 128
+        width: 84
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 467055170eb49174c8456b3a9d286c51
+      internalID: 2140930065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemies Obstacles and Objects_38
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 98
+        width: 21
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8b4f6955ae964734f9ee0db40017b0b1
+      internalID: -168820719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemies Obstacles and Objects_39
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 95
+        width: 35
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2bcb962d4e28a0f42b3ad6d7851285d9
+      internalID: 921421580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemies Obstacles and Objects_40
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 95
+        width: 50
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ca07f1f69b06fbe498d51f2f82dd52b2
+      internalID: -541376896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemies Obstacles and Objects_41
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 86
+        width: 37
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c8733f7133a772444a598247bc10d0f4
+      internalID: 1592904912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemies Obstacles and Objects_42
+      rect:
+        serializedVersion: 2
+        x: 171
+        y: 86
+        width: 42
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bf96823e93fc2af47a09c4fa225ecd2a
+      internalID: 757632631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemies Obstacles and Objects_43
+      rect:
+        serializedVersion: 2
+        x: 219
+        y: 86
+        width: 79
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 83cfd4e084913c04da7108cdfb55a38d
+      internalID: 108259558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemies Obstacles and Objects_44
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 9
+        width: 33
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f88ab1be8c0c7fb4e9e785386483ac59
+      internalID: 48612507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemies Obstacles and Objects_45
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 3
+        width: 65
+        height: 78
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bfc3a94026b7d4b49b1208c04e167931
+      internalID: 417471588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemies Obstacles and Objects_46
+      rect:
+        serializedVersion: 2
+        x: 121
+        y: 3
+        width: 12
+        height: 38
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9ad70bf364729764eb5693f4d7636198
+      internalID: 1635831944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemies Obstacles and Objects_47
+      rect:
+        serializedVersion: 2
+        x: 140
+        y: 3
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b69b339dfe660ab4197dffb53d263fdb
+      internalID: 341110030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: e20dd02d57644124b96e1071a19668bc
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Enemies Obstacles and Objects_0: -1662820301
+      Enemies Obstacles and Objects_1: 469256633
+      Enemies Obstacles and Objects_10: -82474162
+      Enemies Obstacles and Objects_11: 115966248
+      Enemies Obstacles and Objects_12: 1489742128
+      Enemies Obstacles and Objects_13: 2010543154
+      Enemies Obstacles and Objects_14: -993571428
+      Enemies Obstacles and Objects_15: -102024294
+      Enemies Obstacles and Objects_16: -1035138452
+      Enemies Obstacles and Objects_17: 1831089893
+      Enemies Obstacles and Objects_18: -288979885
+      Enemies Obstacles and Objects_19: -1801181839
+      Enemies Obstacles and Objects_2: 371563157
+      Enemies Obstacles and Objects_20: -2015941215
+      Enemies Obstacles and Objects_21: -900507355
+      Enemies Obstacles and Objects_22: 1507511999
+      Enemies Obstacles and Objects_23: 1005635840
+      Enemies Obstacles and Objects_24: 958691341
+      Enemies Obstacles and Objects_25: -543529013
+      Enemies Obstacles and Objects_26: 413494534
+      Enemies Obstacles and Objects_27: -616126311
+      Enemies Obstacles and Objects_28: 2110824254
+      Enemies Obstacles and Objects_29: -680501891
+      Enemies Obstacles and Objects_3: -1195175608
+      Enemies Obstacles and Objects_30: -656535250
+      Enemies Obstacles and Objects_31: 2071265559
+      Enemies Obstacles and Objects_32: 1016083310
+      Enemies Obstacles and Objects_33: 337980833
+      Enemies Obstacles and Objects_34: -1371196071
+      Enemies Obstacles and Objects_35: -863666365
+      Enemies Obstacles and Objects_36: -911461497
+      Enemies Obstacles and Objects_37: 2140930065
+      Enemies Obstacles and Objects_38: -168820719
+      Enemies Obstacles and Objects_39: 921421580
+      Enemies Obstacles and Objects_4: -512703915
+      Enemies Obstacles and Objects_40: -541376896
+      Enemies Obstacles and Objects_41: 1592904912
+      Enemies Obstacles and Objects_42: 757632631
+      Enemies Obstacles and Objects_43: 108259558
+      Enemies Obstacles and Objects_44: 48612507
+      Enemies Obstacles and Objects_45: 417471588
+      Enemies Obstacles and Objects_46: 1635831944
+      Enemies Obstacles and Objects_47: 341110030
+      Enemies Obstacles and Objects_5: -1336776369
+      Enemies Obstacles and Objects_6: -981492499
+      Enemies Obstacles and Objects_7: -1989871456
+      Enemies Obstacles and Objects_8: 798531690
+      Enemies Obstacles and Objects_9: -1764990865
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,91 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1001 &7091969833541970285
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 1480658824313014512, guid: f17a1ab0ed5e091419df00ef3b4db9a9, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -91.46588
+      objectReference: {fileID: 0}
+    - target: {fileID: 1480658824313014512, guid: f17a1ab0ed5e091419df00ef3b4db9a9, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 24.771484
+      objectReference: {fileID: 0}
+    - target: {fileID: 1480658824313014512, guid: f17a1ab0ed5e091419df00ef3b4db9a9, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 32.954357
+      objectReference: {fileID: 0}
+    - target: {fileID: 1480658824313014512, guid: f17a1ab0ed5e091419df00ef3b4db9a9, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1480658824313014512, guid: f17a1ab0ed5e091419df00ef3b4db9a9, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1480658824313014512, guid: f17a1ab0ed5e091419df00ef3b4db9a9, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1480658824313014512, guid: f17a1ab0ed5e091419df00ef3b4db9a9, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1480658824313014512, guid: f17a1ab0ed5e091419df00ef3b4db9a9, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1480658824313014512, guid: f17a1ab0ed5e091419df00ef3b4db9a9, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1480658824313014512, guid: f17a1ab0ed5e091419df00ef3b4db9a9, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3574748128184192998, guid: f17a1ab0ed5e091419df00ef3b4db9a9, type: 3}
+      propertyPath: m_Name
+      value: SerialToUi Variant
+      objectReference: {fileID: 0}
+    m_RemovedComponents:
+    - {fileID: 5262370723024753395, guid: f17a1ab0ed5e091419df00ef3b4db9a9, type: 3}
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 3574748128184192998, guid: f17a1ab0ed5e091419df00ef3b4db9a9, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 7648276299263809659}
+  m_SourcePrefab: {fileID: 100100000, guid: f17a1ab0ed5e091419df00ef3b4db9a9, type: 3}
+--- !u!1 &6050500915338110603 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 3574748128184192998, guid: f17a1ab0ed5e091419df00ef3b4db9a9, type: 3}
+  m_PrefabInstance: {fileID: 7091969833541970285}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &7648276299263809659
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6050500915338110603}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 99bc83717542b7747a6e2a6d24f9da94, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  buttons:
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  sliderForJoystick: {fileID: 0}
+  secondButtonFor1: {fileID: 0}
+  secondButtonFor2: {fileID: 0}
+  secondButtonFor3: {fileID: 0}
+  secondButtonFor4: {fileID: 0}
+  buttonPressColor: {r: 1, g: 0.92156863, b: 0.015686275, a: 1}

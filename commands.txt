@@ -1,0 +1,156 @@
+./adb_all_async shell am start -n com.denisk.funconstructor/com.unity3d.player.UnityPlayerActivity
+./adb_all_async shell am force-stop com.denisk.funconstructor
+
+./adb_all_async shell am start -n com.funconstructor.flappy/com.unity3d.player.UnityPlayerActivity
+./adb_all_async shell am force-stop com.funconstructor.flappy
+
+echo "light=7" | socat - UDP:192.168.100.13:4444 - old not working
+
+printf "%s" "light=7" | socat - UDP:192.168.3.120:4444
+
+
+// UNPACK QUIZ ON THE RASPBERRY
+
+pkill -9 Quiz
+mv Quiz22.zip Downloads/QuizLinux/
+pkill -9 Quiz
+mv Quiz22.zip Downloads/QuizLinux/
+cd Downloads/QuizLinux/
+rm -rf QuizLinux
+unzip Quiz22.zip
+chmod +x QuizLinux/Quiz.x86_64
+sudo pm2 restart 1
+ls
+exit
+
+
+mv ColorRush12.zip Downloads/
+mv BombRush12.zip Downloads/
+mv QuizLinux9.zip Downloads/QuizLinux/
+cd Downloads
+rm -rf ColorRush
+rm -rf BombRush
+unzip ColorRush12.zip
+unzip BombRush12.zip
+ls
+chmod +x ColorRush/ColorRush.x86_64
+chmod +x BombRush/BombRush.x86_64
+cd QuizLinux
+unzip QuizLinux9.zip
+chmod +x QuizLinux/QuizLinux.x86_64
+ls
+
+pkill -9 Quiz
+cd Downloads/
+rm -rf ColorRush
+rm -rf BombRush
+unzip ColorRush\ \(4\).zip
+unzip BombRush\ \(4\).zip
+chmod +x BombRush/BombRush.x86_64
+chmod +x ColorRush/ColorRush.x86_64
+cd QuizLinux/
+rm -rf QuizLinux
+unzip QuizLinux\ \(13\).zip
+chmod +x QuizLinux/Quiz.x86_64
+sudo pm2 restart 1
+ls
+exit
+
+sudo pm2 status
+sudo pm2 stop 2
+sudo pm2 save
+exit
+
+
+chmod +x Downloads/ColorRush/ColorRush.x86_64 
+chmod +x Downloads/BombRush/BombRush.x86_64
+exit
+
+
+pssh -A -i -H "user@192.168.3.101 user@192.168.3.102 user@192.168.3.103 user@192.168.3.104 user@192.168.3.105 user@192.168.3.106 user@192.168.3.107 user@192.168.3.108" \   'pkill -9 Quiz || true; mkdir -p ~/Downloads/QuizLinux; mv -f ~/Quiz24.zip ~/Downloads/QuizLinux/ || true; cd ~/Downloads/QuizLinux; rm -rf QuizLinux; unzip -o Quiz24.zip; chmod +x QuizLinux/Quiz.x86_64; sudo pm2 restart 1; ls'
+pssh -A -i -H "user@192.168.3.101 user@192.168.3.102 user@192.168.3.103 user@192.168.3.104 user@192.168.3.105 user@192.168.3.106 user@192.168.3.107 user@192.168.3.108" \   'pkill -9 Quiz || true; cd ~/Downloads/QuizLinux; rm -rf QuizLinux; unzip -o Quiz22.zip; chmod +x QuizLinux/Quiz.x86_64; sudo pm2 restart 1; ls'
+pssh -A -i -H "user@192.168.3.101 user@192.168.3.102 user@192.168.3.103 user@192.168.3.104 user@192.168.3.105 user@192.168.3.106 user@192.168.3.107 user@192.168.3.108" \   'mv -f ~/SecondMonitor.zip ~/Downloads/ || true; cd ~/Downloads/ rm -rf SecondMonitor; unzip -o SecondMonitor.zip; chmod +x SecondMonitor/SecondMonitor.x86_64; ls'
+
+
+for i in {101..108}; do
+  scp "Quiz24.zip" user@192.168.3.$i:Quiz24.zip
+done
+
+for i in {101..103}; do
+  scp "BombRush12.zip" user@192.168.2.$i:BombRush12.zip
+  scp "ColorRush12.zip" user@192.168.2.$i:ColorRush12.zip
+  scp "QuizLinux9.zip" user@192.168.2.$i:QuizLinux9.zip
+done
+
+
+
+
+sudo apt install -y ca-certificates curl gnupg
+sudo mkdir -p /etc/apt/keyrings
+curl -fsSL https://deb.nodesource.com/gpgkey/nodesource-repo.gpg.key | sudo gpg --dearmor -o /etc/apt/keyrings/nodesource.gpg
+NODE_MAJOR=20
+echo "deb [signed-by=/etc/apt/keyrings/nodesource.gpg] https://deb.nodesource.com/node_$NODE_MAJOR.x nodistro main" | sudo tee /etc/apt/sources.list.d/nodesource.list
+sudo apt update
+sudo apt install -y nodejs
+sudo apt install gcc g++ make -y
+node -v
+
+sudo npm install pm2 -g
+sudo pm2 install pm2-logrotate
+
+cd Downloads/
+python3 -m venv venv
+source ~/Downloads/venv/bin/activate
+sudo apt install python3-rpi.gpio
+pip install adafruit-circuitpython-neopixel
+pip install RPi.GPIO 
+pip install rpi_ws281x
+
+sudo pm2 start QuizLinux/QuizLinux/Quiz_Data/StreamingAssets/button_poll_with_led.py --interpreter ~/Downloads/venv/bin/python --watch
+sudo pm2 save
+sudo pm2 startup
+
+cd Downloads/
+python3 -m venv venv
+source ~/Downloads/venv/bin/activate
+sudo apt install python3-rpi.gpio
+pip install adafruit-circuitpython-neopixel
+pip install RPi.GPIO 
+pip install rpi_ws281x
+sudo pm2 start QuizLinux/QuizLinux/Quiz_Data/StreamingAssets/button_poll_with_led.py --interpreter ~/Downloads/venv/bin/python --watch
+sudo pm2 save
+sudo pm2 startup
+
+
+
+sudo apt update && sudo apt install -y \
+    git \
+    cmake \
+    ninja-build \
+    pkgconf \
+    ccache \
+    clang \
+    llvm \
+    lld \
+    binfmt-support \
+    libssl-dev \
+    python3-setuptools \
+    g++-x86-64-linux-gnu \
+    nasm \
+    python3-clang \
+    squashfs-tools \
+    squashfuse \
+    libc-bin \
+    qtdeclarative5-dev \
+    qml-module-qtquick-controls \
+    qml-module-qtquick-controls2 \
+    qml-module-qtquick-dialogs
+
+    sudo apt install -y \
+    libgcc-12-dev-i386-cross \
+    libgcc-12-dev-amd64-cross \
+    libstdc++-12-dev-i386-cross \
+    libstdc++-12-dev-amd64-cross \
+    libstdc++-12-dev-arm64-cross \
+    libc6-dev-i386-amd64-cross \
+    lib32stdc++-12-dev-amd64-cross

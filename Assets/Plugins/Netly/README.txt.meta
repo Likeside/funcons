@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 8b265d7b449d14f4a89ae1407cb2fd03
+TextScriptImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 225473
+  packageName: NETLY - TCP/UDP/SSL/TLS
+  packageVersion: 3.1.0
+  assetPath: Assets/Plugins/Netly/README.txt
+  uploadId: 620832
